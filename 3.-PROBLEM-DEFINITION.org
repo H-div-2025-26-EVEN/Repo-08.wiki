@@ -1,0 +1,118 @@
+## 1. Need Statement
+
+A low-cost **Vehicle-to-Vehicle (V2V) safety communication device** is required to improve road safety by enabling vehicles to exchange real-time information such as speed, position, and braking status. The system should automatically warn drivers about potential **rear-end collisions, sudden braking ahead, and traffic congestion**.  
+
+The device should work **without cellular infrastructure**, use **short-range wireless communication**, and operate continuously for **at least 3–4 hours** using a low-power DC source. The prototype should be **cost-effective, portable, and reliable**, with a maximum budget of **₹5000**.
+
+---
+
+# 1.1 Question and Answer
+
+### Table 1: Questions and Answers
+
+| Sl.No | Questions | Answer | Objective / Function / Constraint |
+|------|-----------|--------|----------------------------------|
+| 1 | Should the system be automatic or manual? | The system should be fully automatic | Objective |
+| 2 | Should the system depend on cellular networks? | No, it should work independently of cellular infrastructure | Constraint |
+| 3 | Should the device be fixed or portable? | The device should be portable and easily installable in vehicles | Objective |
+| 4 | What should be the communication range? | At least 100–200 meters between vehicles | Constraint |
+| 5 | What type of alerts should the system provide? | Visual and auditory alerts | Function |
+| 6 | What parameters should be transmitted between vehicles? | Speed, location, braking status | Function |
+| 7 | Should the system detect sudden braking? | Yes | Function |
+| 8 | Should the system warn about traffic congestion? | Yes | Function |
+| 9 | How long should the system operate continuously? | At least 3–4 hours | Constraint |
+| 10 | What should be the maximum cost of the prototype? | Within ₹5000 | Constraint |
+| 11 | Should the system minimize false alerts? | Yes | Objective |
+| 12 | Should the system calculate collision risk? | Yes, using Time-to-Collision algorithm | Function |
+
+---
+
+# 1.2 Basic Survey and Requirements
+
+### Table 2: Observations from Literature Survey
+
+| Sl.No | Observation from Surveys | Requirements |
+|------|---------------------------|-------------|
+| 1 | Road accidents frequently occur due to rear-end collisions | System should provide early collision warnings |
+| 2 | Many existing V2V systems rely on cellular infrastructure | System should operate independently without cellular networks |
+| 3 | Drivers often react late to sudden braking of the vehicle ahead | System should detect sudden braking and send alerts |
+| 4 | Traffic congestion causes unexpected slowdowns | System should detect slow-moving vehicles and warn nearby drivers |
+| 5 | Commercial V2V systems are expensive | Prototype should be low-cost and affordable |
+| 6 | Continuous operation is necessary for road safety devices | System should operate for at least 3–4 hours |
+| 7 | Reliable communication between vehicles is necessary | System should use short-range wireless RF communication |
+| 8 | Portable solutions are easier to install in vehicles | Device should be compact and lightweight |
+
+---
+
+# 1.3 Identifying Client's Objectives
+
+### Step 1: Prepare a list of design objectives
+
+### Table 3: Objectives Identified
+
+| Sl.No | Objectives |
+|------|------------|
+| 01 | System should be fully automatic. |
+| 02 | System should establish direct V2V communication between vehicles. |
+| 03 | System should provide real-time alerts to drivers. |
+| 04 | System should be portable and easy to install. |
+| 05 | System should minimize false alerts. |
+| 06 | System should be reliable and energy efficient. |
+| 07 | System should enhance road safety and situational awareness. |
+
+---
+
+### Problem Definition Version 1.1
+
+Design an **automatic Vehicle-to-Vehicle (V2V) communication system** capable of transmitting real-time vehicle information such as speed and position to nearby vehicles. The system should provide timely warnings to drivers to reduce accidents and improve situational awareness while remaining portable, reliable, and user-friendly.
+
+---
+
+# 1.4 Identify Constraints
+
+### Step 1: Prepare a list of design constraints
+
+### Table 4: Identified Constraints
+
+| Sl.No | Constraints |
+|------|-------------|
+| 01 | System should operate without cellular infrastructure. |
+| 02 | Communication range should be at least 100–200 meters. |
+| 03 | System should work continuously for at least 3–4 hours. |
+| 04 | Device should use low-power DC supply for efficiency. |
+| 05 | System should support real-time wireless communication. |
+| 06 | Device should be compact and portable. |
+| 07 | System should accurately detect sudden braking and collision risk. |
+| 08 | System should minimize false alerts. |
+| 09 | Total prototype cost should not exceed ₹5000. |
+
+---
+
+### Problem Definition Version 1.2
+
+Design a **low-cost automatic Vehicle-to-Vehicle (V2V) communication system** that enhances road safety by transmitting real-time data between nearby vehicles. The system should detect sudden braking, potential collisions, and traffic congestion, and provide timely alerts to drivers. The device must operate independently of cellular infrastructure, maintain a communication range of at least 100–200 meters, work continuously for at least 3–4 hours, and be built within a budget of ₹5000.
+
+---
+
+# 1.5 Establish Functions
+
+### Step 1: Prepare a list of design functions
+
+### Table 5: Identified Functions
+
+| Sl.No | Functions |
+|------|------------|
+| 01 | Collect vehicle speed and position data using GPS. |
+| 02 | Detect sudden braking using sensors. |
+| 03 | Transmit vehicle data to nearby vehicles using RF communication. |
+| 04 | Receive data from nearby vehicles. |
+| 05 | Calculate Time-to-Collision (TTC) to determine collision risk. |
+| 06 | Provide visual or audio alerts to the driver. |
+| 07 | Detect traffic congestion conditions. |
+| 08 | Reduce false alerts using filtering algorithms. |
+
+---
+
+### Problem Definition Version 1.3
+
+Design an **automatic short-range Vehicle-to-Vehicle (V2V) communication system** capable of enhancing road safety through real-time situational awareness and collision avoidance. The system should continuously acquire vehicle speed and position data, detect sudden braking events, and wirelessly transmit this information to nearby vehicles. Using a Time-to-Collision (TTC) algorithm, the device should warn drivers about potential collisions, sudden braking ahead, and traffic congestion through visual or auditory alerts. The system must function independently of cellular infrastructure, operate continuously for at least 3–4 hours using a low-power DC source, maintain reliable short-range communication between vehicles, and be implemented within a budget not exceeding ₹5000.
