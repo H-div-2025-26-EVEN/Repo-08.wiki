@@ -2,4 +2,4 @@
 [[<img width="777" height="763" alt="Screenshot 2026-06-12 111354" src="https://github.com/user-attachments/assets/700644c9-229e-4ad7-ae8b-10774664cfb6"/>
 ]]
 * Circuit Design
-[[<img width="3000" height="1000" alt="circuit_image" src="https://github.com/user-attachments/assets/ece31431-b3e8-45ac-97be-af9a8bf846aa"/>]]
+[[<img width="3000" height="900" alt="circuit_image" src="https://github.com/user-attachments/assets/ece31431-b3e8-45ac-97be-af9a8bf846aa"/>]]
