@@ -1,3 +1,7 @@
+* Problem Definition* 
+Design a structurally robust, portable, and user-friendly Machine-to-Machine (M2M) communication Robotic Arm dedicated to automating the reloading sequence of an external rocket launching turret to improve launch cycle efficiency. The primary objectives are to seamlessly integrate with third-party turret systems and perform continuous automated reload cycles for at least 2 hours. To achieve this, the system must perform key functions including real-time state synchronization to ensure safe, collision-free, and precise hand-offs of a 50gm payload. The budget to build this model should not exceed Rs. 4000, maintain physical dimensions within 2.0 ft × 2.0 ft × 2.0 ft and a weight between 1.0kg to 2.0kg, operate using a 5V DC power supply for efficiency and portability and a cost effective architecture of microcontrollers.
+
+
 * 1. Need Statement
 
 A low-cost *Vehicle-to-Vehicle (V2V) safety communication device* is required to improve road safety by enabling vehicles to exchange real-time information such as speed, position, and braking status. The system should automatically warn drivers about potential *rear-end collisions, sudden braking ahead, and traffic congestion*.  
